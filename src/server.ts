@@ -5,13 +5,13 @@ import { initDB } from "./db";
 const main = async () => {
   try {
     await initDB();
-    console.log("Database tables initialized successfully");
+    console.log("DB setup successfully");
 
     app.listen(config.port, () => {
-      console.log(`Example app listening on port ${config.port}`);
+      console.log(`EventHive server running on ${config.port}`);
     });
   } catch (error) {
-    console.error("Failed to initialize database:", error);
+    console.error("Failed to initialize DB:", error);
   }
 };
 
