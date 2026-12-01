@@ -10,3 +10,17 @@ Method : GET | URL : / | Time : 1796152714208
 Method : GET | URL : / | Time : 1796153002170
 
 Method : GET | URL : / | Time : 1796153005531
+
+Method : GET | URL : / | Time : 1796157031089
+
+Method : GET | URL : /api/v1/signup | Time : 1796157042722
+
+Method : POST | URL : /api/v1/auth/signup | Time : 1796157619379
+
+Method : POST | URL : /api/v1/auth/signup | Time : 1796157673700
+
+Method : POST | URL : /api/v1/auth/login | Time : 1796159439422
+
+Method : POST | URL : /api/v1/auth/login | Time : 1796159628422
+
+Method : POST | URL : /api/v1/auth/login | Time : 1796159648744
